@@ -1,4 +1,3 @@
-# Status / TODO
 
 Currently the code is in alpha stage and lot of work is ahead to convert blueHTML into a production read library.
 Next the list of unsupported handlebars features:
