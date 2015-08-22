@@ -1,6 +1,6 @@
 
-Currently the code is in alpha stage and lot of work is ahead to convert blueHTML into a production read library.
-Next the list of unsupported handlebars features:
+Currently the code is in alpha stage and lot of work is ahead to convert blueHTML into a production ready library.
+Next the list of handlebars features and its status:
 
  - Single evaluations: **SUPPORTED** 
 ```html
@@ -13,7 +13,7 @@ Notice that in the context of blueHTML when the path referenced path is in a par
 ```html
 <p>{{../../parentContent}}</p>
 ```
-Current context reference (both by dot or using the reserved word *this*) is NOT supported. Sample:
+Current context reference (both by a dot or using the reserved word *this*) are NOT supported. Sample:
 ```html
 <p>{{./currenttContent}}</p>
 <p>{{this/currenttContent}}</p>
@@ -21,7 +21,8 @@ Current context reference (both by dot or using the reserved word *this*) is NOT
 ```
   - Comments: **PARTIAL**
 
-Only comment in the following format are supported 
+All comments are recognized but not present in the final virtual-dom code. As hyper-script does not support them.
+Besides only certain kind of comments are valid:
 ```html
 {{!-- Supported comment --}}
 {{! NOT SUPPORTED COMMENT }}
